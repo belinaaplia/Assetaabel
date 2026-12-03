@@ -42,9 +42,10 @@
   function compute({ data, month, key, label, today }) {
     const settings = data.kantor.settings;
     const saved = Object.fromEntries(data.kantor.days.map(d => [d.date, d.status]));
-    // Semua tujuan yang digabung ke label ini, mis. Kopi + Sisa Kopi
+    // Hanya tujuan di label ini (mis. Kopi; atau Makan + Makan Week 1-5).
+    // Tujuan yang namanya diawali "Sisa" tidak ikut, supaya penghematan terlihat.
     const ids = new Set(data.categories.filter(c => c.kind === 'expense' &&
-      ((c.rollup || '').trim() || c.name) === label).map(c => c.id));
+      ((c.rollup || '').trim() || c.name) === label && !/^sisa\b/i.test(c.name.trim())).map(c => c.id));
     let spent = 0, workdays = 0;
     const rows = monthDates(month).map(date => {
       const txs = data.transactions.filter(t => t.date === date && t.type === 'expense' && ids.has(t.category_id));
