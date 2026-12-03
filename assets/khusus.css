@@ -1,0 +1,34 @@
+/* Transaksi Khusus (font tulisan tangan memakai yang ada di wishlist.css) */
+main:has(.khusus)>header{display:none}
+.khusus{font-family:"Patrick Hand",cursive;font-size:17px;max-width:900px;margin:0 auto}
+.ktitle{text-align:center;margin-bottom:16px}
+.ktitle>span{color:#d9527a;font-size:20px;letter-spacing:14px}
+.ktitle h2{font-family:"Caveat Brush",cursive;font-weight:400;font-size:clamp(42px,7vw,72px);line-height:1;margin:0;color:#c4244f}
+.ktitle p{margin:4px auto;font-size:22px;letter-spacing:3px;width:max-content;max-width:100%;border-bottom:3px solid #f29bb4}
+.khusus h3{margin:0;font-family:"Caveat Brush",cursive;font-weight:400;font-size:27px;color:#b9254e;overflow-wrap:anywhere}
+.kchips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
+.khusus .kchip{display:flex;align-items:center;gap:8px;font-family:inherit;font-size:18px;font-weight:400;color:#2f2a35;background:var(--chip);border:3px solid transparent;border-radius:22px 16px 22px 18px;padding:6px 16px 6px 10px;box-shadow:none}
+.kchip svg{width:34px;height:34px}.khusus .kchip.on{border-color:#c4244f;box-shadow:0 5px 12px rgba(196,36,79,.18)}
+.c0{--chip:#fbdde5}.c1{--chip:#dcf0e0}.c2{--chip:#dcebf8}.c3{--chip:#e9defa}.c4{--chip:#fcefc9}
+.kbox{border-radius:24px 18px 26px 20px;padding:16px;margin-bottom:14px;min-width:0}
+.k-purple{background:#e9defa}.k-pink{background:#fbdde5}.k-green{background:#dcf0e0}.k-yellow{background:#fcefc9}.k-red{background:#f6c3cb}
+.knew{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fffaf7;border:3px dashed #f29bb4}
+.knew input{flex:1;min-width:170px;width:auto}
+.khusus input{font-family:inherit;font-size:17px;background:rgba(255,255,255,.85);border:2px dashed rgba(90,61,74,.25)}
+.khusus button:not(.kicon):not(.kchip){background:#c4244f;font-family:inherit;font-size:17px}
+.khusus .kicon{background:none;box-shadow:none;border:0;color:#7a3350;font-family:inherit;font-weight:400;font-size:16px;padding:2px 8px;border-radius:8px}
+.khusus .kicon:hover,.khusus .kicon:focus-visible{background:rgba(255,255,255,.7)}
+.khead{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:22px 0 10px}
+.khead svg{width:56px;height:56px}.khead h3{flex:1;font-size:36px;min-width:140px}
+.kstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.kstats .kbox{display:flex;flex-direction:column;align-items:center;text-align:center;margin:0}
+.kstats b{font-family:"Caveat Brush",cursive;font-weight:400;font-size:34px;white-space:nowrap}
+.kmeter{height:14px;background:#fff;border:2px solid #f29bb4;border-radius:12px;overflow:hidden;margin:14px 0}
+.kmeter i{display:block;height:100%;background:#4cab73}.kmeter.over i{background:#c0334d}
+.kform{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end}
+.kform h3,.kactions{grid-column:1/-1}.kform label{color:#2f2a35;font-size:16px;min-width:0}
+.kactions{display:flex;gap:8px}
+.klist{background:#fffaf7;border:2px solid #fbdde5;overflow-x:auto}
+.klist table{font-size:17px}.klist td:nth-child(2){overflow-wrap:anywhere}
+.kempty{text-align:center;color:#7a3350}
+@media (max-width:760px){.klist th,.klist td{padding:6px 3px;font-size:15px}.klist .kicon{padding:2px 4px}}

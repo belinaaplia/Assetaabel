@@ -15,9 +15,10 @@
 
   const PAGES = [
     ['dashboard', 'Dashboard', '🏠'], ['input', 'Input Transaksi', '📝'], ['target', 'Target', '🎯'],
+    ['khusus', 'Transaksi Khusus', '🎉'],
     ['wishlist', 'Wishlist to Buy', '🛍️'], ['kantor', 'Tracing Pengeluaran Kantor', '💼'],
     ['saving', 'Monitoring Saving', '🐷'], ['validation', 'Validation', '✅'],
-    ['simulation', 'Simulation', '🧮'], ['config', 'Konfigurasi', '⚙️']
+    ['config', 'Konfigurasi', '⚙️']
   ];
   const profile = () => {
     const c = window.APP_CONFIG || {};
@@ -68,6 +69,9 @@
     ]);
     state.data = { wallets, sources, groups, categories, transactions, targets };
     state.data.kantor = await Kantor.load(sb);
+    state.data.wish = await Wishlist.load(sb);
+    state.data.khusus = await Khusus.load(sb);
+    state.data.validation = await Validation.load(sb);
   }
   // Simpan ke database, muat ulang, gambar ulang
   async function save(query, message) {
@@ -126,6 +130,9 @@
     };
     const ctx = { data: state.data, month: state.month, sb, save, esc, rp, today };
     const view = { dashboard, input, target,
+      wishlist: el => Wishlist.page(el, ctx),
+      khusus: el => Khusus.page(el, ctx),
+      validation: el => Validation.page(el, ctx),
       kantor: el => Kantor.page(el, ctx),
       config: el => { config(el); Kantor.config(el, ctx); } }[page];
     if (view) view($('#view'));

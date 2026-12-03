@@ -2,8 +2,8 @@
 // HANYA pakai publishable key (sb_publishable_...) atau anon key.
 // JANGAN pernah menaruh secret / service_role key di sini.
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://fgsduqsncxdqrbzdsmuc.supabase.co",
-  SUPABASE_KEY: "sb_publishable_UnF0wwoNaRwHXt79K9EK3A_jRG-ECiB",
+  SUPABASE_URL: "https://ISI-PROJECT-KAMU.supabase.co",
+  SUPABASE_KEY: "ISI-PUBLISHABLE-KEY",
 
   // Opsional
   NAMA: "",    // nama panggilan untuk sapaan

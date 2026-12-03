@@ -1,0 +1,16 @@
+/* Validation */
+.valid{margin-top:16px}
+.vtotal{display:flex;align-items:center;justify-content:center;gap:18px;background:#e9defa;margin-bottom:14px;text-align:center}
+.vtotal>span{font-size:56px}.vtotal div{display:flex;flex-direction:column}.vtotal small{font-weight:600}
+.vtotal b{font-size:clamp(28px,6vw,42px);color:#4d3496}.vtotal b.neg{color:var(--bad)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;align-items:start}
+#bank{display:flex;flex-direction:column;gap:10px}#bank h3,#bank p{margin:0}
+.valid .row small{display:block}.valid .row+label{margin-top:10px}
+.vlists{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;align-items:start;margin-top:14px}
+.vlists section{background:var(--bg)}
+.vhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}.vhead i{font-style:normal;font-size:32px}
+.vhead div{flex:1;min-width:130px}.vhead h3{margin:0}.vhead small{color:var(--text)}.vhead b{font-size:18px;white-space:nowrap}
+.vitem{background:#fffaf7;border-radius:14px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+.vitem .line span{flex:1;min-width:0;overflow-wrap:anywhere}.vitem small{color:var(--muted)}
+.vform{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding-top:10px;border-top:2px dashed #fff}
+.vform label{color:var(--ink)}
